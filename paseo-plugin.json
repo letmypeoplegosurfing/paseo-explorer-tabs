@@ -1,14 +1,16 @@
 {
   "id": "paseo-explorer-tabs",
   "name": "Explorer Tabs",
-  "description": "Choose which tabs the Explorer always opens with, and in what order. Tabs of any plugin can be pinned.",
+  "description": "Open the Explorer with the tabs you want, in your order, every time.",
   "icon": "assets/icon.png",
   "media": ["assets/settings.png"],
   "translations": {
     "ko": {
       "name": "탐색기 탭",
-      "description": "탐색기를 열 때 항상 표시할 탭과 순서를 정합니다. 다른 플러그인의 탭도 고정할 수 있습니다."
+      "description": "탐색기를 열 때마다 원하는 탭이 원하는 순서로 나타납니다."
     }
   },
-  "requirements": { "paseo": ">=0.22.4" }
+  "requirements": {
+    "paseo": ">=0.22.4"
+  }
 }

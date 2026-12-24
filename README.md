@@ -1,17 +1,24 @@
 # Explorer Tabs
 
-Choose which tabs the Explorer of [Paseo](https://paseo.sh) always opens with, and in what order. Tabs of any plugin can be pinned.
+**Stop reopening the same tabs.** Pick your tabs once, and the Explorer of [Paseo](https://paseo.sh) opens with them in your order, in every workspace.
 
-![Explorer Tabs](assets/settings.png)
+![The settings of Explorer Tabs](assets/settings.png)
 
-What it does, its settings and its limits are described in [OVERVIEW.md](OVERVIEW.md).
+- **Your order, every time.** Files first, changes second, or the other way round.
+- **Any plugin's tab can be pinned,** not only the built-in ones.
+- **Hide what you do not use.** Tabs that are switched off are closed when the Explorer opens.
+- **Unsaved work is safe.** A tab with unsaved changes is never closed.
+
+It goes well with [Files+](https://github.com/letmypeoplegosurfing/paseo-files-plus), which can take the place of the built-in Files tab.
+
+Everything it does, and its limits: [OVERVIEW.md](OVERVIEW.md).
 
 ## Install
 
 Needs Paseo 0.22.4 or later.
 
 ```bash
-paseo plugin install github:letmypeoplegosurfing/paseo-explorer-tabs
+paseo plugin install letmypeoplegosurfing/explorer-tabs
 ```
 
 Plugins are trusted code: the server part runs without a sandbox on the machine of the Paseo daemon.
