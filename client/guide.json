@@ -1,0 +1,83 @@
+{
+  "en": {
+    "guide": "Guide",
+    "pin": "Choose the tabs",
+    "pinHint": "Tabs that are on open with the Explorer. Use the arrows to set their order.",
+    "other": "Add a tab of another plugin",
+    "otherHint": "Open the tab once in a workspace. It then appears under Open tabs.",
+    "unsaved": "Unsaved work",
+    "unsavedHint": "A tab with unsaved changes is never closed."
+  },
+  "ko": {
+    "guide": "사용 안내",
+    "pin": "탭 선택하기",
+    "pinHint": "켜진 탭은 탐색기와 함께 열립니다. 순서는 화살표로 정합니다.",
+    "other": "다른 플러그인의 탭 추가하기",
+    "otherHint": "작업 공간에서 해당 탭을 한 번 열면 ‘열려 있는 탭’에 표시됩니다.",
+    "unsaved": "저장하지 않은 작업",
+    "unsavedHint": "저장하지 않은 변경 사항이 있는 탭은 닫지 않습니다."
+  },
+  "ja": {
+    "guide": "使い方",
+    "pin": "タブを選ぶ",
+    "pinHint": "オンのタブはエクスプローラーと一緒に開きます。順序は矢印で決めます。",
+    "other": "他のプラグインのタブを追加",
+    "otherHint": "ワークスペースでタブを一度開くと、「開いているタブ」に表示されます。",
+    "unsaved": "未保存の作業",
+    "unsavedHint": "未保存の変更があるタブは閉じません。"
+  },
+  "zh-CN": {
+    "guide": "使用指南",
+    "pin": "选择标签页",
+    "pinHint": "已开启的标签页会随资源管理器一起打开。使用箭头调整顺序。",
+    "other": "添加其他插件的标签页",
+    "otherHint": "在工作区中打开一次该标签页，它就会出现在“打开的标签页”下。",
+    "unsaved": "未保存的内容",
+    "unsavedHint": "有未保存更改的标签页不会被关闭。"
+  },
+  "es": {
+    "guide": "Guía",
+    "pin": "Elegir las pestañas",
+    "pinHint": "Las pestañas activadas se abren con el explorador. Usa las flechas para ordenarlas.",
+    "other": "Añadir una pestaña de otro plugin",
+    "otherHint": "Ábrela una vez en un espacio de trabajo y aparecerá en Pestañas abiertas.",
+    "unsaved": "Trabajo sin guardar",
+    "unsavedHint": "Una pestaña con cambios sin guardar nunca se cierra."
+  },
+  "fr": {
+    "guide": "Guide",
+    "pin": "Choisir les onglets",
+    "pinHint": "Les onglets activés s’ouvrent avec l’explorateur. Utilisez les flèches pour les ordonner.",
+    "other": "Ajouter l’onglet d’un autre plugin",
+    "otherHint": "Ouvrez-le une fois dans un espace de travail. Il apparaît ensuite sous Onglets ouverts.",
+    "unsaved": "Travail non enregistré",
+    "unsavedHint": "Un onglet contenant des modifications non enregistrées n’est jamais fermé."
+  },
+  "pt-BR": {
+    "guide": "Guia",
+    "pin": "Escolher as abas",
+    "pinHint": "As abas ativadas abrem com o explorador. Use as setas para definir a ordem.",
+    "other": "Adicionar uma aba de outro plugin",
+    "otherHint": "Abra a aba uma vez em um workspace. Ela aparecerá em Abas abertas.",
+    "unsaved": "Trabalho não salvo",
+    "unsavedHint": "Uma aba com alterações não salvas nunca é fechada."
+  },
+  "ru": {
+    "guide": "Руководство",
+    "pin": "Выбор вкладок",
+    "pinHint": "Включённые вкладки открываются вместе с проводником. Порядок задаётся стрелками.",
+    "other": "Вкладка другого плагина",
+    "otherHint": "Откройте её один раз в рабочей области, и она появится в разделе «Открытые вкладки».",
+    "unsaved": "Несохранённая работа",
+    "unsavedHint": "Вкладка с несохранёнными изменениями никогда не закрывается."
+  },
+  "ar": {
+    "guide": "الدليل",
+    "pin": "اختيار علامات التبويب",
+    "pinHint": "تُفتح علامات التبويب المفعّلة مع المستكشف. استخدم الأسهم لترتيبها.",
+    "other": "إضافة علامة تبويب من إضافة أخرى",
+    "otherHint": "افتحها مرة واحدة في مساحة عمل، وستظهر ضمن «علامات التبويب المفتوحة».",
+    "unsaved": "العمل غير المحفوظ",
+    "unsavedHint": "لا تُغلق أبدًا علامة تبويب بها تغييرات غير محفوظة."
+  }
+}

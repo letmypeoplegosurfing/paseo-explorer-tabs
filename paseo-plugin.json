@@ -2,6 +2,7 @@
   "id": "paseo-explorer-tabs",
   "name": "Explorer Tabs",
   "description": "Choose which tabs the Explorer always opens with, and in what order. Tabs of any plugin can be pinned.",
+  "icon": "assets/icon.png",
   "media": ["assets/settings.png"],
   "translations": {
     "ko": {

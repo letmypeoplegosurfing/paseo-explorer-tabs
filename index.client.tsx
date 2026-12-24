@@ -1,5 +1,6 @@
 import type { PluginClientContext, PluginSurfaceProps } from "@getpaseo/plugin/client";
 import { followWorkspaces } from "./client/follow-workspaces";
+import { Guide, guideMessages } from "./client/guide";
 import { messages } from "./client/messages";
 import { SettingsScreen } from "./client/settings-screen";
 
@@ -10,6 +11,12 @@ export default function contribute(client: PluginClientContext) {
     title: messages.message("pinned"),
     icon: "PanelRight",
     Component: (props: PluginSurfaceProps) => <SettingsScreen {...props} follower={follower} />,
+  });
+  client.addSettingsScreen({
+    id: "guide",
+    title: guideMessages.message("guide"),
+    icon: "BookOpen",
+    Component: Guide,
   });
   client.addCommandCenterItem({
     id: "configure",
