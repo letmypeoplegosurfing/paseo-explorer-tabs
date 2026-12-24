@@ -1,0 +1,18 @@
+{
+  "pinned": "탐색기 탭",
+  "pinnedHint": "켜진 탭은 탐색기를 열 때 이 순서대로 표시되고, 꺼진 탭은 닫힙니다.",
+  "moveUp": "위로 이동",
+  "moveDown": "아래로 이동",
+  "open": "열려 있는 탭",
+  "openHint": "다른 플러그인의 탭을 고정하려면 작업 공간에서 해당 탭을 한 번 여세요.",
+  "openEmpty": "추가할 수 있는 다른 탭이 없습니다",
+  "add": "추가",
+  "configure": "탐색기 탭 설정",
+  "files": "파일 (기본 제공)",
+  "changes": "변경 사항",
+  "pullRequest": "풀 리퀘스트",
+  "opening": "탐색기를 열 때",
+  "startOnFirst": "첫 번째 탭으로 시작",
+  "startOnFirstHint": "끄면 마지막으로 사용한 탭을 유지합니다.",
+  "reset": "초기화"
+}

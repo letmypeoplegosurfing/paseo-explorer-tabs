@@ -1,0 +1,18 @@
+{
+  "pinned": "资源管理器标签页",
+  "pinnedHint": "打开资源管理器时，已开启的标签页按此顺序显示，已关闭的标签页会被关闭。",
+  "moveUp": "上移",
+  "moveDown": "下移",
+  "open": "打开的标签页",
+  "openHint": "要固定其他插件的标签页，请先在工作区中打开一次。",
+  "openEmpty": "没有可添加的标签页",
+  "add": "添加",
+  "configure": "设置资源管理器标签页",
+  "files": "文件（内置）",
+  "changes": "更改",
+  "pullRequest": "拉取请求",
+  "opening": "打开资源管理器时",
+  "startOnFirst": "从第一个标签页开始",
+  "startOnFirstHint": "关闭后将保留上次使用的标签页。",
+  "reset": "重置"
+}

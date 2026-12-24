@@ -1,0 +1,18 @@
+{
+  "pinned": "Onglets de l’explorateur",
+  "pinnedHint": "Les onglets activés s’ouvrent avec l’explorateur, dans cet ordre. Les onglets désactivés sont fermés à son ouverture.",
+  "moveUp": "Monter",
+  "moveDown": "Descendre",
+  "open": "Onglets ouverts",
+  "openHint": "Pour épingler l’onglet d’un autre plugin, ouvrez-le une fois dans un espace de travail.",
+  "openEmpty": "Aucun autre onglet à ajouter",
+  "add": "Ajouter",
+  "configure": "Choisir les onglets de l’explorateur",
+  "files": "Fichiers (intégré)",
+  "changes": "Modifications",
+  "pullRequest": "Pull request",
+  "opening": "À l’ouverture de l’explorateur",
+  "startOnFirst": "Commencer par le premier onglet",
+  "startOnFirstHint": "Sinon, le dernier onglet utilisé est conservé.",
+  "reset": "Réinitialiser"
+}

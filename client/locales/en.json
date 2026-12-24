@@ -1,0 +1,18 @@
+{
+  "pinned": "Explorer tabs",
+  "pinnedHint": "Tabs that are on open with the Explorer, in this order. Tabs that are off are closed when it opens.",
+  "moveUp": "Move up",
+  "moveDown": "Move down",
+  "open": "Open tabs",
+  "openHint": "To pin a tab of another plugin, open it once in a workspace.",
+  "openEmpty": "No other tabs to add",
+  "add": "Add",
+  "configure": "Choose Explorer tabs",
+  "files": "Files (built-in)",
+  "changes": "Changes",
+  "pullRequest": "Pull request",
+  "opening": "When the Explorer opens",
+  "startOnFirst": "Start on the first tab",
+  "startOnFirstHint": "Otherwise it keeps the tab you used last.",
+  "reset": "Reset"
+}

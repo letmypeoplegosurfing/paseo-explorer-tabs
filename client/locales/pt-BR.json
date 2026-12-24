@@ -1,0 +1,18 @@
+{
+  "pinned": "Abas do explorador",
+  "pinnedHint": "As abas ativadas abrem com o explorador, nesta ordem. As desativadas são fechadas quando ele abre.",
+  "moveUp": "Mover para cima",
+  "moveDown": "Mover para baixo",
+  "open": "Abas abertas",
+  "openHint": "Para fixar uma aba de outro plugin, abra-a uma vez em um workspace.",
+  "openEmpty": "Nenhuma outra aba para adicionar",
+  "add": "Adicionar",
+  "configure": "Escolher as abas do explorador",
+  "files": "Arquivos (integrado)",
+  "changes": "Alterações",
+  "pullRequest": "Pull request",
+  "opening": "Ao abrir o explorador",
+  "startOnFirst": "Começar na primeira aba",
+  "startOnFirstHint": "Caso contrário, mantém a última aba usada.",
+  "reset": "Redefinir"
+}

@@ -1,0 +1,18 @@
+{
+  "pinned": "Pestañas del explorador",
+  "pinnedHint": "Las pestañas activadas se abren con el explorador en este orden. Las desactivadas se cierran al abrirlo.",
+  "moveUp": "Mover hacia arriba",
+  "moveDown": "Mover hacia abajo",
+  "open": "Pestañas abiertas",
+  "openHint": "Para fijar una pestaña de otro plugin, ábrela una vez en un espacio de trabajo.",
+  "openEmpty": "No hay más pestañas que añadir",
+  "add": "Añadir",
+  "configure": "Elegir las pestañas del explorador",
+  "files": "Archivos (integrado)",
+  "changes": "Cambios",
+  "pullRequest": "Solicitud de extracción",
+  "opening": "Al abrir el explorador",
+  "startOnFirst": "Empezar en la primera pestaña",
+  "startOnFirstHint": "Si no, se mantiene la última pestaña usada.",
+  "reset": "Restablecer"
+}
