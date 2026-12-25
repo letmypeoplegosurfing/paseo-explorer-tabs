@@ -2,7 +2,7 @@
 
 **Stop reopening the same tabs.** Pick your tabs once, and the Explorer of [Paseo](https://paseo.sh) opens with them in your order, in every workspace.
 
-![The settings of Explorer Tabs](assets/settings.png)
+![The Explorer with the pinned tabs Files+ and Changes](assets/explorer.png)
 
 - **Your order, every time.** Files first, changes second, or the other way round.
 - **Any plugin's tab can be pinned,** not only the built-in ones.

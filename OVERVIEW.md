@@ -1,16 +1,25 @@
-Explorer Tabs lets you decide which tabs the Explorer, the panel on the right, opens with and in what order. It works like the settings for the sidebar.
+Open the Explorer, the panel on the right, and your tabs are already there, in your order. Explorer Tabs sets this up once for every workspace on the host.
 
-In the plugin's settings:
+## Your tabs, already open
 
-- Switch a tab on to pin it. A pinned tab is opened whenever the Explorer opens and it is missing.
-- Switch a tab off to keep it out. It is closed when the Explorer opens.
-- Use the arrows to set the order.
-- Add a tab of any other plugin. Paseo does not tell plugins which panels exist, so open the tab once in a workspace and it appears under "Open tabs".
+- **Switch a tab on** and it is there every time the Explorer opens.
+- **Switch a tab off** and it is closed when the Explorer opens.
+- **Use the arrows** to set the order.
 
-Tabs that are not in the list are left alone. A tab with unsaved work is never closed. Tabs that show one particular thing, such as a file, a terminal or an agent, cannot be pinned.
+The Explorer starts on the first tab. If you prefer, it keeps the one you used last.
 
-By default the list has Files+ (from the `paseo-files-plus` plugin) and Changes on, and the built-in Files and Pull request off. Tabs of plugins that are not installed are skipped. If the first tab in the list is one of them, tabs that are off stay open, so you keep the built-in Files without Files+.
+## Tabs of other plugins too
 
-Putting tabs in order closes and reopens the ones that are out of place, which resets what they show, such as expanded folders. This only happens when the order differs from the list.
+Open the tab in a workspace and leave it open. It appears under "Open tabs" in the settings, where you can pin it like a built-in one.
 
-The list is saved on the host and applies to all of its workspaces. Nothing is sent elsewhere.
+## Your work stays open
+
+A tab with unsaved work is never closed. Tabs that are not in your list are left alone.
+
+## Good to know
+
+- At first, Files+ and Changes are on, and the built-in Files and Pull request are off. Files+ is a separate plugin.
+- Tabs of plugins that are not installed are skipped. If the first tab in your list is one of them, tabs that are off stay open. So without Files+ you keep the built-in Files.
+- When the order differs from your list, the tabs that are out of place are closed and opened again. This resets what they show, such as expanded folders.
+- Tabs that show one particular thing, such as a file, a terminal or an agent, cannot be pinned.
+- The list is saved on the host. Nothing is sent elsewhere.

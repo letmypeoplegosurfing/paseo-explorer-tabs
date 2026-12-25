@@ -3,7 +3,7 @@
   "name": "Explorer Tabs",
   "description": "Open the Explorer with the tabs you want, in your order, every time.",
   "icon": "assets/icon.png",
-  "media": ["assets/settings.png"],
+  "media": ["assets/explorer.png", "assets/settings.png"],
   "translations": {
     "ko": {
       "name": "탐색기 탭",
